@@ -1,0 +1,35 @@
+H1{
+    border-style: ridge;
+    text-align: center;
+    color:blueviolet
+    
+
+}
+img{
+    display: block;
+    margin:0 auto;
+    width:150px ;
+    height: 150px;
+
+}
+img{
+    display:block;
+    margin:0 auto;
+    width: 200px;
+    height: 200px;
+}
+
+p{
+    font-size: 23px;
+    text-align: justify;
+}
+ul{
+    font-size: 23px;
+}
+tr{
+    font-size:23px;
+    text-align: center;
+}
+body{
+    background-color:gainsboro ;
+}
